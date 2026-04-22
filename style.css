@@ -1,0 +1,63 @@
+.bg-store-top {
+    width: 60vw;
+    height: 40vh;
+    background-image: url('https://assets.ccbp.in/frontend/static-website/foundations-bg.png');
+}
+.store-img {
+    margin-left: auto;
+    width: 160px;
+    height: 180px;
+    margin-top: 10px;
+}
+.bg-bs-container {
+    width: 60vw;
+    height: 80VW;
+    background-size: cover;
+    background-color: #ffffff;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin-top: 200px;
+}
+.bs-sub-head {
+    font-family: "Roboto";
+    font-size: 35px;
+    text-align: left;
+    padding: 20px;
+    padding-top: 20px;
+    padding-bottom: 4px;
+    color: #323f4b;
+    font-weight: bold;
+}
+.lang-container {
+    width: 25vw;
+    height: 20vw;
+    background-size: cover;
+    background-color: #ffffff;
+    border-width: 2px;
+    margin: 20px;
+    margin-top: 1px;
+    border-color: #cbd2d9;
+    border-radius: 10px;
+    border-style: solid;
+}
+.lang-icons {
+    width: 100px;
+    height: 60px;
+}
+.name-of-lang {
+    font-family: "Roboto";
+    font-size: 18px;
+    text-align: center;
+    color: #323f4b;
+    padding: 1px;
+    font-weight: 600;
+    padding-bottom: 1px;
+}
+.noof-course {
+    font-family: "Roboto";
+    font-size: 20px;
+    text-align: left;
+    color: #7b8794;
+    padding: 20px;
+    padding-top: 1px;
+}
